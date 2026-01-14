@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about the rigorous multi-stage judging process for the National Fish & Chip Awards. From application review to mystery visits, discover how winners are selected.">
+
+  <title>Judging Process | National Fish & Chip Awards</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/utilities.css">
+  <link rel="stylesheet" href="css/pages/judging.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="page">
+    <!-- Header -->
+    <header class="header" id="header">
+      <div class="header__inner">
+        <a href="index.html" class="header__brand" aria-label="National Fish & Chip Awards - Home">
+          <img src="images/nfca-logo.png" alt="" class="header__logo-img" aria-hidden="true">
+          <div class="header__brand-text">
+            <span class="header__title">National Fish <span class="header__title-amp">&</span> Chip Awards</span>
+            <span class="header__subtitle">Brought to you by the <strong>NFFF</strong></span>
+          </div>
+        </a>
+
+        <nav class="nav" aria-label="Main navigation">
+          <a href="index.html" class="nav__link">Home</a>
+          <a href="categories.html" class="nav__link">Categories</a>
+          <a href="rules.html" class="nav__link">Rules</a>
+          <a href="judging.html" class="nav__link nav__link--active">Judging</a>
+          <a href="case-studies.html" class="nav__link">Case Studies</a>
+          <a href="contact.html" class="nav__link">Contact</a>
+        </nav>
+
+        <div class="header__actions">
+          <a href="#enter" class="btn btn--primary btn--sm hidden md:block">Enter Now</a>
+          <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+            <svg class="menu-toggle__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <line x1="3" y1="12" x2="21" y2="12"/>
+              <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav__backdrop" data-state="closed" aria-hidden="true"></div>
+    <nav class="mobile-nav" id="mobile-nav" data-state="closed" aria-label="Mobile navigation">
+      <div class="mobile-nav__header">
+        <span class="font-semibold">Menu</span>
+        <button class="mobile-nav__close" aria-label="Close menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="mobile-nav__links">
+        <a href="index.html" class="mobile-nav__link">Home</a>
+        <a href="categories.html" class="mobile-nav__link">Categories</a>
+        <a href="rules.html" class="mobile-nav__link">Rules</a>
+        <a href="judging.html" class="mobile-nav__link mobile-nav__link--active">Judging</a>
+        <a href="case-studies.html" class="mobile-nav__link">Case Studies</a>
+        <a href="contact.html" class="mobile-nav__link">Contact</a>
+      </div>
+      <div class="mobile-nav__cta">
+        <a href="#enter" class="btn btn--primary w-full">Enter Now</a>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content" class="page__content">
+
+      <!-- Page Header -->
+      <div class="page-header">
+        <div class="container">
+          <div class="page-header__content">
+            <nav class="page-header__breadcrumb" aria-label="Breadcrumb">
+              <a href="index.html" class="page-header__breadcrumb-link">Home</a>
+              <span aria-hidden="true">/</span>
+              <span aria-current="page">Judging</span>
+            </nav>
+            <h1 class="page-header__title">The Judging Process</h1>
+            <p class="page-header__description">
+              Our multi-stage judging process ensures every entrant is assessed fairly and thoroughly by industry experts. Here's how we find the UK's finest.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Our Principles -->
+      <section class="section py-8">
+        <div class="container">
+          <div class="principles-grid">
+            <div class="principle-card">
+              <div class="principle-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                  <polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+              </div>
+              <h3 class="principle-card__title">Transparency</h3>
+              <p class="principle-card__description">Clear criteria and open communication throughout the entire process.</p>
+            </div>
+
+            <div class="principle-card">
+              <div class="principle-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <line x1="12" y1="8" x2="12" y2="16"/>
+                  <line x1="8" y1="12" x2="16" y2="12"/>
+                </svg>
+              </div>
+              <h3 class="principle-card__title">Fairness</h3>
+              <p class="principle-card__description">Every entrant judged equally, regardless of size or location.</p>
+            </div>
+
+            <div class="principle-card">
+              <div class="principle-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              </div>
+              <h3 class="principle-card__title">Expertise</h3>
+              <p class="principle-card__description">Judged by respected industry professionals and food experts.</p>
+            </div>
+
+            <div class="principle-card">
+              <div class="principle-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                </svg>
+              </div>
+              <h3 class="principle-card__title">Excellence</h3>
+              <p class="principle-card__description">Celebrating the highest standards of quality and innovation.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Judging Timeline -->
+      <section class="section bg-surface">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-header__title">The Five Stages</h2>
+            <p class="section-header__subtitle">
+              From your initial application to the awards ceremony, here's what to expect at each stage of the judging process.
+            </p>
+          </div>
+
+          <div class="judging-timeline">
+            <div class="judging-timeline__item">
+              <div class="judging-timeline__marker">
+                <span class="judging-timeline__number">1</span>
+              </div>
+              <div class="judging-timeline__content">
+                <div class="judging-timeline__header">
+                  <span class="judging-timeline__date">January - February</span>
+                  <h3 class="judging-timeline__title">Application Review</h3>
+                </div>
+                <p class="judging-timeline__description">
+                  Every entry is carefully reviewed by our judging panel. We assess your written submissions, looking at business history, product quality, staff development, and community involvement.
+                </p>
+                <div class="judging-timeline__details">
+                  <h4>What we look for:</h4>
+                  <ul>
+                    <li>Clear articulation of your business values and vision</li>
+                    <li>Evidence of quality sourcing and preparation</li>
+                    <li>Commitment to staff training and development</li>
+                    <li>Customer focus and community engagement</li>
+                    <li>Innovation and business growth</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="judging-timeline__item">
+              <div class="judging-timeline__marker">
+                <span class="judging-timeline__number">2</span>
+              </div>
+              <div class="judging-timeline__content">
+                <div class="judging-timeline__header">
+                  <span class="judging-timeline__date">March</span>
+                  <h3 class="judging-timeline__title">Shortlisting & Notifications</h3>
+                </div>
+                <p class="judging-timeline__description">
+                  Based on the initial review, we create a shortlist for each category. All entrants are notified of their status, with successful candidates progressing to the interview stage.
+                </p>
+                <div class="judging-timeline__details">
+                  <h4>What happens:</h4>
+                  <ul>
+                    <li>All entrants receive feedback on their application</li>
+                    <li>Shortlisted candidates notified by email and phone</li>
+                    <li>Interview schedule communicated to finalists</li>
+                    <li>Finalist badges made available for marketing use</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="judging-timeline__item">
+              <div class="judging-timeline__marker">
+                <span class="judging-timeline__number">3</span>
+              </div>
+              <div class="judging-timeline__content">
+                <div class="judging-timeline__header">
+                  <span class="judging-timeline__date">March - April</span>
+                  <h3 class="judging-timeline__title">Zoom Interviews</h3>
+                </div>
+                <p class="judging-timeline__description">
+                  Shortlisted candidates participate in video interviews with our judging panel. This is your opportunity to bring your entry to life and demonstrate your passion.
+                </p>
+                <div class="judging-timeline__details">
+                  <h4>Interview format:</h4>
+                  <ul>
+                    <li>30-45 minute video call with 2-3 judges</li>
+                    <li>Discussion of your entry and business journey</li>
+                    <li>Opportunity to share additional evidence</li>
+                    <li>Q&A session with the panel</li>
+                  </ul>
+                  <div class="judging-tip">
+                    <strong>Tip:</strong> Be yourself! We want to see your genuine passion for the industry.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="judging-timeline__item">
+              <div class="judging-timeline__marker">
+                <span class="judging-timeline__number">4</span>
+              </div>
+              <div class="judging-timeline__content">
+                <div class="judging-timeline__header">
+                  <span class="judging-timeline__date">April - May</span>
+                  <h3 class="judging-timeline__title">Mystery Visits</h3>
+                </div>
+                <p class="judging-timeline__description">
+                  Our mystery shoppers visit finalists anonymously to assess the real customer experience. This ensures consistency and authenticity in judging.
+                </p>
+                <div class="judging-timeline__details">
+                  <h4>What's assessed:</h4>
+                  <ul>
+                    <li>Product quality, temperature, and presentation</li>
+                    <li>Customer service and staff knowledge</li>
+                    <li>Cleanliness and hygiene standards</li>
+                    <li>Atmosphere and overall experience</li>
+                    <li>Value for money</li>
+                  </ul>
+                  <div class="callout callout--info mt-4">
+                    <svg class="callout__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="12" r="10"/>
+                      <line x1="12" y1="16" x2="12" y2="12"/>
+                      <line x1="12" y1="8" x2="12.01" y2="8"/>
+                    </svg>
+                    <div class="callout__content">
+                      <p class="callout__text">Mystery visits are conducted during normal operating hours. Treat every customer as a potential judge!</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="judging-timeline__item judging-timeline__item--final">
+              <div class="judging-timeline__marker">
+                <span class="judging-timeline__number">5</span>
+              </div>
+              <div class="judging-timeline__content">
+                <div class="judging-timeline__header">
+                  <span class="judging-timeline__date">May - June</span>
+                  <h3 class="judging-timeline__title">Final Deliberation & Awards</h3>
+                </div>
+                <p class="judging-timeline__description">
+                  Our expert panel convenes to review all evidence and determine winners. Scores from all stages are combined to identify the top performers in each category.
+                </p>
+                <div class="judging-timeline__details">
+                  <h4>The process:</h4>
+                  <ul>
+                    <li>Comprehensive scoring across all judging stages</li>
+                    <li>Panel discussion and consensus building</li>
+                    <li>Winners selected based on overall excellence</li>
+                    <li>Results announced at the Awards Ceremony</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Meet the Judges -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-header__title">Meet the Panel</h2>
+            <p class="section-header__subtitle">
+              Our judges bring decades of experience across food service, hospitality, and business excellence.
+            </p>
+          </div>
+
+          <div class="grid grid--4">
+            <div class="judge-card">
+              <div class="judge-card__image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80"
+                  alt="Portrait of James Morrison"
+                  class="judge-card__image"
+                  loading="lazy"
+                >
+              </div>
+              <div class="judge-card__content">
+                <h3 class="judge-card__name">James Morrison</h3>
+                <p class="judge-card__role">Head Judge</p>
+                <p class="judge-card__bio">Former NFCA winner and industry consultant with 30+ years experience.</p>
+              </div>
+            </div>
+
+            <div class="judge-card">
+              <div class="judge-card__image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80"
+                  alt="Portrait of Sarah Chen"
+                  class="judge-card__image"
+                  loading="lazy"
+                >
+              </div>
+              <div class="judge-card__content">
+                <h3 class="judge-card__name">Sarah Chen</h3>
+                <p class="judge-card__role">Food Quality Expert</p>
+                <p class="judge-card__bio">Food scientist and quality assurance specialist.</p>
+              </div>
+            </div>
+
+            <div class="judge-card">
+              <div class="judge-card__image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80"
+                  alt="Portrait of Michael O'Brien"
+                  class="judge-card__image"
+                  loading="lazy"
+                >
+              </div>
+              <div class="judge-card__content">
+                <h3 class="judge-card__name">Michael O'Brien</h3>
+                <p class="judge-card__role">Business Excellence</p>
+                <p class="judge-card__bio">Hospitality business advisor and author.</p>
+              </div>
+            </div>
+
+            <div class="judge-card">
+              <div class="judge-card__image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80"
+                  alt="Portrait of Emma Williams"
+                  class="judge-card__image"
+                  loading="lazy"
+                >
+              </div>
+              <div class="judge-card__content">
+                <h3 class="judge-card__name">Emma Williams</h3>
+                <p class="judge-card__role">Customer Experience</p>
+                <p class="judge-card__bio">Hospitality training specialist and mystery dining expert.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Scoring Section -->
+      <section class="section bg-surface">
+        <div class="container container--narrow">
+          <div class="section-header">
+            <h2 class="section-header__title">How We Score</h2>
+            <p class="section-header__subtitle">
+              Each aspect of your entry contributes to your overall score. Here's the weighting for each component.
+            </p>
+          </div>
+
+          <div class="scoring-breakdown">
+            <div class="scoring-item">
+              <div class="scoring-item__header">
+                <span class="scoring-item__label">Written Application</span>
+                <span class="scoring-item__value">25%</span>
+              </div>
+              <div class="scoring-item__bar">
+                <div class="scoring-item__fill" style="width: 25%"></div>
+              </div>
+            </div>
+
+            <div class="scoring-item">
+              <div class="scoring-item__header">
+                <span class="scoring-item__label">Zoom Interview</span>
+                <span class="scoring-item__value">25%</span>
+              </div>
+              <div class="scoring-item__bar">
+                <div class="scoring-item__fill" style="width: 25%"></div>
+              </div>
+            </div>
+
+            <div class="scoring-item">
+              <div class="scoring-item__header">
+                <span class="scoring-item__label">Mystery Visit</span>
+                <span class="scoring-item__value">35%</span>
+              </div>
+              <div class="scoring-item__bar">
+                <div class="scoring-item__fill" style="width: 35%"></div>
+              </div>
+            </div>
+
+            <div class="scoring-item">
+              <div class="scoring-item__header">
+                <span class="scoring-item__label">Panel Assessment</span>
+                <span class="scoring-item__value">15%</span>
+              </div>
+              <div class="scoring-item__bar">
+                <div class="scoring-item__fill" style="width: 15%"></div>
+              </div>
+            </div>
+          </div>
+
+          <p class="text-center text-secondary mt-8">
+            Mystery visits carry the highest weight because they represent the authentic customer experience—the true measure of excellence.
+          </p>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section class="section">
+        <div class="container container--narrow text-center">
+          <h2 class="mb-4">Ready to Be Judged?</h2>
+          <p class="lead mb-8">
+            If you believe your business represents the best of British fish and chips, we want to hear from you.
+          </p>
+          <div class="flex flex-col gap-4 justify-center sm:flex-row">
+            <a href="#enter" class="btn btn--primary btn--lg">
+              Enter the Awards
+            </a>
+            <a href="categories.html" class="btn btn--secondary btn--lg">
+              View Categories
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__main">
+          <div class="footer__grid">
+            <div class="footer__brand">
+              <div class="footer__brand-header">
+                <img src="images/nfca-logo.png" alt="" class="footer__logo-img" aria-hidden="true">
+                <div class="footer__brand-text">
+                  <span class="footer__title">National Fish <span class="footer__title-amp">&</span> Chip Awards</span>
+                  <span class="footer__brought-by">Brought to you by the <strong>NFFF</strong></span>
+                </div>
+              </div>
+              <p class="footer__tagline">
+                The UK's most prestigious celebration of fish and chip excellence, recognising quality, innovation, and community since 1988.
+              </p>
+            </div>
+
+            <div>
+              <h4 class="footer__column-title">Awards</h4>
+              <ul class="footer__links">
+                <li><a href="categories.html" class="footer__link">Categories</a></li>
+                <li><a href="rules.html" class="footer__link">Entry Rules</a></li>
+                <li><a href="judging.html" class="footer__link">Judging Process</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="footer__column-title">Resources</h4>
+              <ul class="footer__links">
+                <li><a href="case-studies.html" class="footer__link">Case Studies</a></li>
+                <li><a href="#" class="footer__link">FAQs</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="footer__column-title">Contact</h4>
+              <ul class="footer__links">
+                <li><a href="contact.html" class="footer__link">Get in Touch</a></li>
+                <li><a href="mailto:info@nfca.co.uk" class="footer__link">info@nfca.co.uk</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <div class="footer__bottom-inner">
+            <p class="footer__copyright">
+              &copy; 2025 National Fish & Chip Awards. All rights reserved.
+            </p>
+            <div class="footer__legal">
+              <a href="#" class="footer__legal-link">Privacy Policy</a>
+              <a href="#" class="footer__legal-link">Terms of Use</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/main.js" defer></script>
+
+  <!-- Convore Chat Widget -->
+  <div style="width: 0; height: 0;" id="VG_OVERLAY_CONTAINER">
+    <!-- Here is where CONVOCORE renders the widget. -->
+    <!-- Set render to 'full-width' then adjust the width and height to 500px (for example) to render the chatbot itself without the popup. -->
+  </div>
+
+  <!-- Remove 'defer' if you want widget to load faster (Will affect website loading) -->
+  <script defer>
+      (function() {
+          window.VG_CONFIG = {
+              ID: "ms99pc7jzs8gr641", // YOUR AGENT ID
+              region: 'eu', // YOUR ACCOUNT REGION 
+              render: 'bottom-right', // Widget position
+              title: 'Virtual Assistant', // Widget title
+              // modalMode: true, // Set this to 'true' to open the widget in modal mode
+              stylesheets: [
+                  "https://vg-bunny-cdn.b-cdn.net/vg_live_build/styles.css"
+              ],
+              // THIS IS SUPPOSED TO BE CHANGED OR REMOVED.
+              // user: {
+              //     name: 'John Doe', // User's name
+              //     email: 'johndoe@gmail.com', // User's email
+              //     phone: '+1234567890', // User's phone number
+              // }
+              // Optional user data -- end
+              // **
+              // userID: 'USER_ID', // If you want to use your own user_id
+              // autostart: true, // Whether to autostart the chatbot with the proactive message
+          }
+          var VG_SCRIPT = document.createElement("script");
+          VG_SCRIPT.src = "https://vg-bunny-cdn.b-cdn.net/vg_live_build/vg_bundle.js";
+          VG_SCRIPT.defer = true; // Remove 'defer' if you want widget to load faster (Will affect website loading)
+          document.body.appendChild(VG_SCRIPT);
+      })()
+  </script>
+</body>
+</html>

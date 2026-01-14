@@ -1,0 +1,421 @@
+/* ==========================================================================
+   NFCA Judging Page Styles
+   ========================================================================== */
+
+/* ==========================================================================
+   Principles Grid
+   ========================================================================== */
+
+.principles-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .principles-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-6);
+  }
+}
+
+.principle-card {
+  text-align: center;
+  padding: var(--space-6);
+  background-color: var(--color-surface);
+  border-radius: var(--radius-xl);
+  transition: all var(--transition-base);
+}
+
+.principle-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg), var(--shadow-gold-soft);
+}
+
+.principle-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  background: var(--gradient-gold-radial);
+  color: var(--color-text-on-primary);
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--space-4);
+  box-shadow: var(--shadow-gold-soft);
+  transition: all var(--transition-base);
+}
+
+.principle-card:hover .principle-card__icon {
+  transform: scale(1.1);
+  box-shadow: var(--shadow-gold-medium);
+}
+
+.principle-card__icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.principle-card__title {
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  margin-bottom: var(--space-2);
+}
+
+.principle-card__description {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+/* ==========================================================================
+   Judging Timeline
+   ========================================================================== */
+
+.judging-timeline {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Vertical line */
+.judging-timeline::before {
+  content: '';
+  position: absolute;
+  left: 24px;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: var(--gradient-gold-vertical);
+  border-radius: var(--radius-full);
+  box-shadow: 0 0 15px rgba(255, 199, 44, 0.3);
+}
+
+@media (min-width: 768px) {
+  .judging-timeline::before {
+    left: 32px;
+  }
+}
+
+.judging-timeline__item {
+  position: relative;
+  padding-left: 64px;
+  padding-bottom: var(--space-10);
+}
+
+@media (min-width: 768px) {
+  .judging-timeline__item {
+    padding-left: 80px;
+    padding-bottom: var(--space-12);
+  }
+}
+
+.judging-timeline__item:last-child {
+  padding-bottom: 0;
+}
+
+/* Timeline marker */
+.judging-timeline__marker {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 48px;
+  height: 48px;
+  background-color: var(--color-surface);
+  border: 3px solid transparent;
+  background-image: linear-gradient(var(--color-surface), var(--color-surface)), var(--gradient-gold-border);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-gold-soft);
+}
+
+@media (min-width: 768px) {
+  .judging-timeline__marker {
+    width: 64px;
+    height: 64px;
+    border-width: 4px;
+  }
+}
+
+.judging-timeline__number {
+  font-size: var(--text-lg);
+  font-weight: var(--font-bold);
+  background: var(--gradient-gold-text);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@media (min-width: 768px) {
+  .judging-timeline__number {
+    font-size: var(--text-2xl);
+  }
+}
+
+/* Final item special styling */
+.judging-timeline__item--final .judging-timeline__marker {
+  background-color: var(--color-primary);
+}
+
+.judging-timeline__item--final .judging-timeline__number {
+  color: var(--color-text-on-primary);
+}
+
+/* Timeline content */
+.judging-timeline__content {
+  background-color: var(--color-surface-elevated);
+  border-radius: var(--radius-xl);
+  padding: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .judging-timeline__content {
+    padding: var(--space-8);
+  }
+}
+
+.judging-timeline__header {
+  margin-bottom: var(--space-4);
+}
+
+.judging-timeline__date {
+  display: inline-block;
+  font-size: var(--text-xs);
+  font-weight: var(--font-semibold);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wider);
+  color: var(--color-primary);
+  margin-bottom: var(--space-2);
+}
+
+.judging-timeline__title {
+  font-size: var(--text-xl);
+  font-weight: var(--font-bold);
+  margin: 0;
+}
+
+@media (min-width: 768px) {
+  .judging-timeline__title {
+    font-size: var(--text-2xl);
+  }
+}
+
+.judging-timeline__description {
+  font-size: var(--text-base);
+  color: var(--color-text-secondary);
+  line-height: var(--leading-relaxed);
+  margin-bottom: var(--space-5);
+}
+
+.judging-timeline__details {
+  padding-top: var(--space-4);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.judging-timeline__details h4 {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-3);
+}
+
+.judging-timeline__details ul {
+  margin: 0;
+  padding-left: var(--space-5);
+}
+
+.judging-timeline__details li {
+  font-size: var(--text-sm);
+  margin-bottom: var(--space-2);
+}
+
+.judging-timeline__details li:last-child {
+  margin-bottom: 0;
+}
+
+/* Judging tip callout */
+.judging-tip {
+  margin-top: var(--space-4);
+  padding: var(--space-4);
+  background-color: var(--color-primary-subtle);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  color: var(--color-text-primary);
+}
+
+.judging-tip strong {
+  color: var(--color-primary);
+}
+
+/* ==========================================================================
+   Judge Cards
+   ========================================================================== */
+
+.judge-card {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  text-align: center;
+  transition: all var(--transition-base);
+}
+
+.judge-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg), var(--shadow-gold-soft);
+}
+
+.judge-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--gradient-gold);
+  opacity: 0;
+  transition: opacity var(--transition-base);
+  z-index: 10;
+}
+
+.judge-card:hover::before {
+  opacity: 1;
+}
+
+.judge-card__image-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.judge-card__image {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.judge-card:hover .judge-card__image {
+  transform: scale(1.05);
+}
+
+.judge-card__content {
+  padding: var(--space-5);
+}
+
+.judge-card__name {
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  margin-bottom: var(--space-1);
+}
+
+.judge-card__role {
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: var(--color-primary);
+  margin-bottom: var(--space-3);
+}
+
+.judge-card__bio {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+/* ==========================================================================
+   Scoring Breakdown
+   ========================================================================== */
+
+.scoring-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  background-color: var(--color-surface-elevated);
+  border-radius: var(--radius-xl);
+  padding: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .scoring-breakdown {
+    padding: var(--space-8);
+  }
+}
+
+.scoring-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.scoring-item__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.scoring-item__label {
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: var(--color-text-primary);
+}
+
+.scoring-item__value {
+  font-size: var(--text-lg);
+  font-weight: var(--font-bold);
+  color: var(--color-primary);
+}
+
+.scoring-item__bar {
+  height: 8px;
+  background-color: var(--color-surface);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.scoring-item__fill {
+  height: 100%;
+  background: var(--gradient-gold);
+  border-radius: var(--radius-full);
+  transition: width 0.5s ease-out;
+  box-shadow: 0 0 10px rgba(255, 199, 44, 0.4);
+  position: relative;
+  overflow: hidden;
+}
+
+.scoring-item__fill::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  animation: scoring-shine 2s ease-in-out infinite;
+}
+
+@keyframes scoring-shine {
+  0%, 100% { left: -100%; }
+  50% { left: 100%; }
+}
+
+/* ==========================================================================
+   Responsive Adjustments
+   ========================================================================== */
+
+@media (max-width: 767px) {
+  .principles-grid .principle-card {
+    padding: var(--space-4);
+  }
+
+  .principle-card__icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .principle-card__icon svg {
+    width: 24px;
+    height: 24px;
+  }
+}

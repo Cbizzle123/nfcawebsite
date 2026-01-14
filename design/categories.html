@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore all National Fish & Chip Awards categories - from Fish & Chip Shop of the Year to Best Newcomer. Find the right category for your business.">
+
+  <title>Award Categories | National Fish & Chip Awards</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/utilities.css">
+  <link rel="stylesheet" href="css/pages/categories.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="page">
+    <!-- Header -->
+    <header class="header" id="header">
+      <div class="header__inner">
+        <a href="index.html" class="header__brand" aria-label="National Fish & Chip Awards - Home">
+          <img src="images/nfca-logo.png" alt="" class="header__logo-img" aria-hidden="true">
+          <div class="header__brand-text">
+            <span class="header__title">National Fish <span class="header__title-amp">&</span> Chip Awards</span>
+            <span class="header__subtitle">Brought to you by the <strong>NFFF</strong></span>
+          </div>
+        </a>
+
+        <nav class="nav" aria-label="Main navigation">
+          <a href="index.html" class="nav__link">Home</a>
+          <a href="categories.html" class="nav__link nav__link--active">Categories</a>
+          <a href="rules.html" class="nav__link">Rules</a>
+          <a href="judging.html" class="nav__link">Judging</a>
+          <a href="case-studies.html" class="nav__link">Case Studies</a>
+          <a href="contact.html" class="nav__link">Contact</a>
+        </nav>
+
+        <div class="header__actions">
+          <a href="#enter" class="btn btn--primary btn--sm hidden md:block">Enter Now</a>
+          <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+            <svg class="menu-toggle__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <line x1="3" y1="12" x2="21" y2="12"/>
+              <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav__backdrop" data-state="closed" aria-hidden="true"></div>
+    <nav class="mobile-nav" id="mobile-nav" data-state="closed" aria-label="Mobile navigation">
+      <div class="mobile-nav__header">
+        <span class="font-semibold">Menu</span>
+        <button class="mobile-nav__close" aria-label="Close menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="mobile-nav__links">
+        <a href="index.html" class="mobile-nav__link">Home</a>
+        <a href="categories.html" class="mobile-nav__link mobile-nav__link--active">Categories</a>
+        <a href="rules.html" class="mobile-nav__link">Rules</a>
+        <a href="judging.html" class="mobile-nav__link">Judging</a>
+        <a href="case-studies.html" class="mobile-nav__link">Case Studies</a>
+        <a href="contact.html" class="mobile-nav__link">Contact</a>
+      </div>
+      <div class="mobile-nav__cta">
+        <a href="#enter" class="btn btn--primary w-full">Enter Now</a>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content" class="page__content">
+
+      <!-- Page Header -->
+      <div class="page-header">
+        <div class="container">
+          <div class="page-header__content">
+            <nav class="page-header__breadcrumb" aria-label="Breadcrumb">
+              <a href="index.html" class="page-header__breadcrumb-link">Home</a>
+              <span aria-hidden="true">/</span>
+              <span aria-current="page">Categories</span>
+            </nav>
+            <h1 class="page-header__title">Award Categories</h1>
+            <p class="page-header__description">
+              Discover all the ways your business can be recognised for excellence.
+              Our categories celebrate every aspect of the fish and chip industry.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category Navigation -->
+      <section class="category-nav">
+        <div class="container">
+          <div class="tabs__list" role="tablist" aria-label="Category groups">
+            <button class="tabs__trigger" role="tab" data-tab="all" aria-selected="true">All Categories</button>
+            <button class="tabs__trigger" role="tab" data-tab="group-a" aria-selected="false">Group A</button>
+            <button class="tabs__trigger" role="tab" data-tab="group-b" aria-selected="false">Group B</button>
+            <button class="tabs__trigger" role="tab" data-tab="group-c" aria-selected="false">Group C</button>
+            <button class="tabs__trigger" role="tab" data-tab="group-d" aria-selected="false">Group D</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Group A Categories -->
+      <section class="section category-section" data-group="group-a">
+        <div class="container">
+          <div class="category-section__header">
+            <div class="category-section__badge">Group A</div>
+            <h2 class="category-section__title">Core Business Awards</h2>
+            <p class="category-section__description">
+              Our flagship categories recognising overall excellence in fish and chip shops and restaurants.
+            </p>
+          </div>
+
+          <div class="grid grid--2">
+            <article class="category-card">
+              <div class="category-card__image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1580217593608-61931cefc821?w=600&q=80"
+                  alt="Busy fish and chip shop with customers ordering at counter"
+                  class="category-card__image"
+                  loading="lazy"
+                >
+                <span class="category-card__status category-card__status--open">Entries Open</span>
+              </div>
+              <div class="category-card__content">
+                <h3 class="category-card__title">Fish & Chip Shop of the Year</h3>
+                <p class="category-card__description">
+                  The most coveted award in the industry. Recognises exceptional quality, customer service, business practices, and community engagement. Open to all UK fish and chip shops.
+                </p>
+                <div class="category-card__meta">
+                  <div class="category-card__meta-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                      <line x1="16" y1="2" x2="16" y2="6"/>
+                      <line x1="8" y1="2" x2="8" y2="6"/>
+                      <line x1="3" y1="10" x2="21" y2="10"/>
+                    </svg>
+                    <span>Closes 31 Jan 2025</span>
+                  </div>
+                  <div class="category-card__meta-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                      <path d="M2 17l10 5 10-5"/>
+                      <path d="M2 12l10 5 10-5"/>
+                    </svg>
+                    <span>Regional & National Finals</span>
+                  </div>
+                </div>
+                <button class="btn btn--primary w-full" data-modal="shop-of-year">
+                  View Details
+                </button>
+              </div>
+            </article>
+
+            <article class="category-card">
+              <div class="category-card__image-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=600&q=80"
+                  alt="Elegant fish and chip restaurant dining area"
+                  class="category-card__image"
+                  loading="lazy"
+                >
+                <span class="category-card__status category-card__status--open">Entries Open</span>
+              </div>
+              <div class="category-card__content">
+                <h3 class="category-card__title">Fish & Chip Restaurant of the Year</h3>
+                <p class="category-card__description">
+                  Celebrating excellence in restaurant-style fish and chip dining. Judges assess food quality, ambiance, service standards, and overall dining experience.
+                </p>
+                <div class="category-card__meta">
+                  <div class="category-card__meta-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                      <line x1="16" y1="2" x2="16" y2="6"/>
+                      <line x1="8" y1="2" x2="8" y2="6"/>
+                      <line x1="3" y1="10" x2="21" y2="10"/>
+                    </svg>
+                    <span>Closes 31 Jan 2025</span>
+                  </div>
+                  <div class="category-card__meta-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                    </svg>
+                    <span>Restaurant category</span>
+                  </div>
+                </div>
+                <button class="btn btn--primary w-full" data-modal="restaurant-of-year">
+                  View Details
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Group B Categories -->
+      <section class="section category-section bg-surface" data-group="group-b">
+        <div class="container">
+          <div class="category-section__header">
+            <div class="category-section__badge">Group B</div>
+            <h2 class="category-section__title">Special Recognition Awards</h2>
+            <p class="category-section__description">
+              Celebrating specific achievements and emerging talent within the industry.
+            </p>
+          </div>
+
+          <div class="grid grid--3">
+            <article class="category-card category-card--compact">
+              <div class="category-card__content">
+                <span class="card__tag">Group B</span>
+                <h3 class="category-card__title">Best Newcomer</h3>
+                <p class="category-card__description">
+                  For shops opened within the last 3 years making a significant impact on the industry.
+                </p>
+                <div class="category-card__footer">
+                  <span class="text-sm text-muted">Closes 31 Jan 2025</span>
+                  <button class="btn btn--ghost btn--sm" data-modal="best-newcomer">
+                    Learn More
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="category-card category-card--compact">
+              <div class="category-card__content">
+                <span class="card__tag">Group B</span>
+                <h3 class="category-card__title">Best Mobile Operator</h3>
+                <p class="category-card__description">
+                  Recognising excellence in mobile fish and chip services and food trucks.
+                </p>
+                <div class="category-card__footer">
+                  <span class="text-sm text-muted">Closes 31 Jan 2025</span>
+                  <button class="btn btn--ghost btn--sm" data-modal="mobile-operator">
+                    Learn More
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="category-card category-card--compact">
+              <div class="category-card__content">
+                <span class="card__tag">Group B</span>
+                <h3 class="category-card__title">Best Seaside Location</h3>
+                <p class="category-card__description">
+                  Celebrating coastal establishments that embody the traditional British seaside experience.
+                </p>
+                <div class="category-card__footer">
+                  <span class="text-sm text-muted">Closes 31 Jan 2025</span>
+                  <button class="btn btn--ghost btn--sm" data-modal="seaside-location">
+                    Learn More
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="category-card category-card--compact">
+              <div class="category-card__content">
+                <span class="card__tag">Group B</span>
+                <h3 class="category-card__title">Best Delivery Service</h3>
+                <p class="category-card__description">
+                  For shops excelling in delivery operations, food quality on arrival, and customer service.
+                </p>
+                <div class="category-card__footer">
+                  <span class="text-sm text-muted">Closes 31 Jan 2025</span>
+                  <button class="btn btn--ghost btn--sm" data-modal="delivery-service">
+                    Learn More
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="category-card category-card--compact">
+              <div class="category-card__content">
+                <span class="card__tag">Group B</span>
+                <h3 class="category-card__title">Best Healthier Choices</h3>
+                <p class="category-card__description">
+                  Recognising shops offering outstanding healthier menu options without compromising taste.
+                </p>
+                <div class="category-card__footer">
+                  <span class="text-sm text-muted">Closes 31 Jan 2025</span>
+                  <button class="btn btn--ghost btn--sm" data-modal="healthier-choices">
+                    Learn More
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="category-card category-card--compact">
+              <div class="category-card__content">
+                <span class="card__tag">Group B</span>
+                <h3 class="category-card__title">Best Gluten-Free</h3>
+                <p class="category-card__description">
+                  For shops providing exceptional gluten-free options with proper cross-contamination controls.
+                </p>
+                <div class="category-card__footer">
+                  <span class="text-sm text-muted">Closes 31 Jan 2025</span>
+                  <button class="btn btn--ghost btn--sm" data-modal="gluten-free">
+                    Learn More
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Group C Categories -->
+      <section class="section category-section" data-group="group-c">
+        <div class="container">
+          <div class="category-section__header">
+            <div class="category-section__badge">Group C</div>
+            <h2 class="category-section__title">Operational Excellence</h2>
+            <p class="category-section__description">
+              Celebrating behind-the-scenes excellence that drives great businesses.
+            </p>
+          </div>
+
+          <div class="grid grid--3">
+            <article class="category-card category-card--compact">
+              <div class="category-card__content">
+                <span class="card__tag">Group C</span>
+                <h3 class="category-card__title">Best Team</h3>
+                <p class="category-card__description">
+                  Recognising outstanding staff culture, training programmes, and teamwork.
+                </p>
+                <div class="category-card__footer">
+                  <span class="text-sm text-muted">Closes 31 Jan 2025</span>
+                  <button class="btn btn--ghost btn--sm" data-modal="best-team">
+                    Learn More
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="category-card category-card--compact">
+              <div class="category-card__content">
+                <span class="card__tag">Group C</span>
+                <h3 class="category-card__title">Best Marketing Campaign</h3>
+                <p class="category-card__description">
+                  For shops demonstrating creative and effective marketing strategies.
+                </p>
+                <div class="category-card__footer">
+                  <span class="text-sm text-muted">Closes 31 Jan 2025</span>
+                  <button class="btn btn--ghost btn--sm" data-modal="marketing">
+                    Learn More
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="category-card category-card--compact">
+              <div class="category-card__content">
+                <span class="card__tag">Group C</span>
+                <h3 class="category-card__title">Best Sustainability</h3>
+                <p class="category-card__description">
+                  Celebrating environmental responsibility and sustainable business practices.
+                </p>
+                <div class="category-card__footer">
+                  <span class="text-sm text-muted">Closes 31 Jan 2025</span>
+                  <button class="btn btn--ghost btn--sm" data-modal="sustainability">
+                    Learn More
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Group D Categories -->
+      <section class="section category-section bg-surface" data-group="group-d">
+        <div class="container">
+          <div class="category-section__header">
+            <div class="category-section__badge">Group D</div>
+            <h2 class="category-section__title">Individual Excellence</h2>
+            <p class="category-section__description">
+              Recognising individuals who go above and beyond in service of the industry.
+            </p>
+          </div>
+
+          <div class="grid grid--2">
+            <article class="category-card category-card--compact">
+              <div class="category-card__content">
+                <span class="card__tag">Group D</span>
+                <h3 class="category-card__title">Young Fish Frier of the Year</h3>
+                <p class="category-card__description">
+                  Celebrating talented young professionals under 25 showing exceptional promise and skill.
+                </p>
+                <div class="category-card__footer">
+                  <span class="text-sm text-muted">Closes 31 Jan 2025</span>
+                  <button class="btn btn--ghost btn--sm" data-modal="young-frier">
+                    Learn More
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="category-card category-card--compact">
+              <div class="category-card__content">
+                <span class="card__tag">Group D</span>
+                <h3 class="category-card__title">Lifetime Achievement Award</h3>
+                <p class="category-card__description">
+                  Honouring individuals who have made an outstanding contribution to the industry over their career.
+                </p>
+                <div class="category-card__footer">
+                  <span class="text-sm text-muted">Nomination only</span>
+                  <button class="btn btn--ghost btn--sm" data-modal="lifetime">
+                    Learn More
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section class="section">
+        <div class="container container--narrow text-center">
+          <h2 class="mb-4">Not Sure Which Category?</h2>
+          <p class="lead mb-8">
+            Our team is here to help you find the best fit for your business.
+            Many shops enter multiple categories to maximise their chances.
+          </p>
+          <div class="flex flex-col gap-4 justify-center sm:flex-row">
+            <a href="contact.html" class="btn btn--primary btn--lg">
+              Contact Our Team
+            </a>
+            <a href="rules.html" class="btn btn--secondary btn--lg">
+              Read Entry Rules
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__main">
+          <div class="footer__grid">
+            <div class="footer__brand">
+              <div class="footer__brand-header">
+                <img src="images/nfca-logo.png" alt="" class="footer__logo-img" aria-hidden="true">
+                <div class="footer__brand-text">
+                  <span class="footer__title">National Fish <span class="footer__title-amp">&</span> Chip Awards</span>
+                  <span class="footer__brought-by">Brought to you by the <strong>NFFF</strong></span>
+                </div>
+              </div>
+              <p class="footer__tagline">
+                The UK's most prestigious celebration of fish and chip excellence, recognising quality, innovation, and community since 1988.
+              </p>
+              <div class="footer__social">
+                <a href="https://facebook.com" class="footer__social-link" aria-label="Facebook">
+                  <svg class="footer__social-icon" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                  </svg>
+                </a>
+                <a href="https://instagram.com" class="footer__social-link" aria-label="Instagram">
+                  <svg class="footer__social-icon" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                  </svg>
+                </a>
+                <a href="https://twitter.com" class="footer__social-link" aria-label="X (Twitter)">
+                  <svg class="footer__social-icon" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <div>
+              <h4 class="footer__column-title">Awards</h4>
+              <ul class="footer__links">
+                <li><a href="categories.html" class="footer__link">Categories</a></li>
+                <li><a href="rules.html" class="footer__link">Entry Rules</a></li>
+                <li><a href="judging.html" class="footer__link">Judging Process</a></li>
+                <li><a href="#" class="footer__link">Past Winners</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="footer__column-title">Resources</h4>
+              <ul class="footer__links">
+                <li><a href="case-studies.html" class="footer__link">Case Studies</a></li>
+                <li><a href="#" class="footer__link">Media Kit</a></li>
+                <li><a href="#" class="footer__link">FAQs</a></li>
+                <li><a href="#" class="footer__link">Press Releases</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="footer__column-title">Contact</h4>
+              <ul class="footer__links">
+                <li><a href="contact.html" class="footer__link">Get in Touch</a></li>
+                <li><a href="mailto:info@nfca.co.uk" class="footer__link">info@nfca.co.uk</a></li>
+                <li><a href="tel:+441234567890" class="footer__link">01onal 234 567 890</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <div class="footer__bottom-inner">
+            <p class="footer__copyright">
+              &copy; 2025 National Fish & Chip Awards. All rights reserved.
+            </p>
+            <div class="footer__legal">
+              <a href="#" class="footer__legal-link">Privacy Policy</a>
+              <a href="#" class="footer__legal-link">Terms of Use</a>
+              <a href="#" class="footer__legal-link">Cookie Settings</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Category Detail Modal Template -->
+  <div class="modal-backdrop" data-state="closed" aria-hidden="true"></div>
+  <div class="modal" id="category-modal" data-state="closed" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal__header">
+      <h2 class="modal__title" id="modal-title">Category Title</h2>
+      <button class="modal__close" aria-label="Close modal">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <div class="modal__body">
+      <!-- Dynamic content loaded here -->
+    </div>
+    <div class="modal__footer">
+      <button class="btn btn--secondary" data-close-modal>Close</button>
+      <a href="#enter" class="btn btn--primary">Enter This Category</a>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/main.js" defer></script>
+
+  <!-- Convore Chat Widget -->
+  <div style="width: 0; height: 0;" id="VG_OVERLAY_CONTAINER">
+    <!-- Here is where CONVOCORE renders the widget. -->
+    <!-- Set render to 'full-width' then adjust the width and height to 500px (for example) to render the chatbot itself without the popup. -->
+  </div>
+
+  <!-- Remove 'defer' if you want widget to load faster (Will affect website loading) -->
+  <script defer>
+      (function() {
+          window.VG_CONFIG = {
+              ID: "ms99pc7jzs8gr641", // YOUR AGENT ID
+              region: 'eu', // YOUR ACCOUNT REGION 
+              render: 'bottom-right', // Widget position
+              title: 'Virtual Assistant', // Widget title
+              // modalMode: true, // Set this to 'true' to open the widget in modal mode
+              stylesheets: [
+                  "https://vg-bunny-cdn.b-cdn.net/vg_live_build/styles.css"
+              ],
+              // THIS IS SUPPOSED TO BE CHANGED OR REMOVED.
+              // user: {
+              //     name: 'John Doe', // User's name
+              //     email: 'johndoe@gmail.com', // User's email
+              //     phone: '+1234567890', // User's phone number
+              // }
+              // Optional user data -- end
+              // **
+              // userID: 'USER_ID', // If you want to use your own user_id
+              // autostart: true, // Whether to autostart the chatbot with the proactive message
+          }
+          var VG_SCRIPT = document.createElement("script");
+          VG_SCRIPT.src = "https://vg-bunny-cdn.b-cdn.net/vg_live_build/vg_bundle.js";
+          VG_SCRIPT.defer = true; // Remove 'defer' if you want widget to load faster (Will affect website loading)
+          document.body.appendChild(VG_SCRIPT);
+      })()
+  </script>
+</body>
+</html>
